@@ -1,4 +1,7 @@
 # Analyse-des-facteurs-de-d-pression-chez-les-tudiants
+<img width="620" height="338" alt="Analyse des facteurs" src="https://github.com/user-attachments/assets/816b8e0a-31e1-468f-9940-4d8b67987cf8" />
+
+
 
 
 ## Description
@@ -7,7 +10,6 @@ qui peuvent être liés à la dépression. Les données ont été importées
 dans SQL Server, nettoyées avec Power Query, puis présentées dans un
 tableau de bord Power BI.
 
-![Aperçu du tableau de bord](apercu.png)
 
 ## Objectif
 Mieux connaître la situation des étudiants : leurs études, leur sommeil,
