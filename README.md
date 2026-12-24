@@ -1,4 +1,4 @@
-# Analyse-des-facteurs-de-d-pression-chez-les-tudiants
+# Analyse-des-facteurs-de-depression-chez-les-tudiants
 <img width="620" height="338" alt="Analyse des facteurs" src="https://github.com/user-attachments/assets/816b8e0a-31e1-468f-9940-4d8b67987cf8" />
 
 
