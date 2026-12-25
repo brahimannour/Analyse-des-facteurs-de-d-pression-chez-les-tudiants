@@ -3,13 +3,11 @@
 
 
 
-
 ## Description
 Ce projet étudie la situation de 502 étudiants à travers des facteurs
 qui peuvent être liés à la dépression. Les données ont été importées
-dans SQL Server, nettoyées avec Power Query, puis présentées dans un
+et nettoyées dans Microsoft SQL Server, puis présentées dans un
 tableau de bord Power BI.
-
 
 ## Objectif
 Mieux connaître la situation des étudiants : leurs études, leur sommeil,
@@ -32,19 +30,18 @@ leurs finances et leur alimentation.
 - Le niveau 4 de satisfaction est le plus fréquent (116 étudiants).
 
 ## Outils
-- **SQL Server** : stockage des données
-- **Power Query** : nettoyage des données
+- **Microsoft SQL Server** : stockage et nettoyage des données
 - **Power BI Desktop** : tableau de bord
 
 ## Étapes
 1. Importation des données dans SQL Server
-2. Connexion de Power BI à SQL Server
-3. Nettoyage des données avec Power Query
+2. Nettoyage des données avec SQL Server
+3. Connexion de Power BI à SQL Server
 4. Création des graphiques et du filtre
 
 ## Remarque
 Ce projet est un exercice d'analyse de données, pas un diagnostic médical.
 
 ## Auteur
-**Brahim Annour**
+**Brahim Annour**  
 Informaticien, analyste de données et créateur de sites web
